@@ -3,7 +3,6 @@
 Chat with any GitHub repository using AI. Ask questions about your codebase in natural language and get instant, accurate answers with source citations.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
-![License](https://img.shields.io/badge/License-MIT-green.svg)
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen.svg)
 
 ## 🎯 Features
